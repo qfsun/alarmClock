@@ -1,0 +1,12 @@
+APP_TITLE = "任务提醒工具"
+ICON_FILENAME = "alarm.ico"
+
+PRIMARY_BLUE = "#2f8ff0"
+PRIMARY_BLUE_DARK = "#1d6fd1"
+SKY_BLUE = "#eaf5ff"
+PANEL_BG = "#ffffff"
+APP_BG = "#f4f8fd"
+TEXT_DARK = "#1f2d3d"
+TEXT_MUTED = "#6b7c8f"
+BORDER = "#d7e6f5"
+SELECT_BG = "#d9ecff"

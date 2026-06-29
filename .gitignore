@@ -1,0 +1,6 @@
+__pycache__/
+tasks.json
+dist/
+build/
+*.spec
+.win7build/
